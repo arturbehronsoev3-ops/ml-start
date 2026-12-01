@@ -1,0 +1,11 @@
+gods = ['Zeus', 'Apollo','Ares']
+print(gods)
+gods.append('Hermes')
+print(gods)
+gods.insert(1,'Hades')
+print(gods)
+gods.remove('Apollo')
+print(gods)
+a = gods.pop()
+print(a)
+print(gods)
